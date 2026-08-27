@@ -1,6 +1,7 @@
 # 💫 About Me:
 
-# 🧬 CODELIX — Where Life Meets Logic<br><br>Hey! I'm **Aditya** — a **Biology student, Full-Stack Developer & AI enthusiast** exploring **Biology × Computer Science × AI**.<br><br>💻 **Languages:** Python | C | C++ | JavaScript | HTML | CSS<br>🌐 **Stack:** MERN | PERN | REST APIs | Frontend | Backend | Databases<br>🤖 **AI/ML:** LLMs | Model Training | Fine-tuning | Data Science | Machine Learning | Deep Learning | NLP<br>🗣️ **Speech AI:** TTS | Speech Synthesis | Voice Models | Speech Processing<br>🧠 **Core:** Logic Building | Algorithms | Problem Solving | Automation | Experimentation<br><br>🧬 **Biology → Understanding Life** | 💻 **Code → Building Systems** | 🤖 **AI → Teaching Machines**<br><br>⚡ **Learn how it works. Build how you imagine it.**
+# 🧬 CODELIX — Where Life Meets Logic<br><br>Hey! I'm **CODING WITH PANDA** — a **Biology student, Programmer, Full-Stack Developer & AI enthusiast** exploring the intersection of **Life Sciences × Computer Science × Artificial Intelligence**.<br><br>I love **building things, solving problems, experimenting with AI, training models, and understanding how systems work under the hood**.<br><br>🧠 **What I Do:** Full-Stack Development | Data Science | AI/ML | LLM Training | Speech & TTS | Automation | Logic Building<br><br>🧬 **My Perspective:** I study **life**, build with **code**, and experiment with **intelligence**.<br><br>⚡ **Always learning. Always building. Always experimenting.**<br><br>**CODELIX — Where Biology Meets Technology. 🧬💻🤖**
+
 
 
 
