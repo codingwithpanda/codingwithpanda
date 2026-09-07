@@ -1,6 +1,19 @@
-# 💫 About Me:
+## 💫 About Me
 
-# 🧬 CODELIX — Where Life Meets Logic<br><br>Hey! I'm **CODING WITH PANDA** — a **Biology student, Programmer, Full-Stack Developer & AI enthusiast** exploring the intersection of **Life Sciences × Computer Science × Artificial Intelligence**.<br><br>I love **building things, solving problems, experimenting with AI, training models, and understanding how systems work under the hood**.<br><br>🧠 **What I Do:** Full-Stack Development | Data Science | AI/ML | LLM Training | Speech & TTS | Automation | Logic Building<br><br>🧬 **My Perspective:** I study **life**, build with **code**, and experiment with **intelligence**.<br><br>⚡ **Always learning. Always building. Always experimenting.**<br><br>**CODELIX — Where Biology Meets Technology. 🧬💻🤖**
+### 🧬 CODELIX — Where Life Meets Logic
+
+Hey! I'm **CODING WITH PANDA** — a Biology student, Programmer, Full-Stack Developer & AI enthusiast exploring the intersection of **Life Sciences × Computer Science × Artificial Intelligence**.<br><br>
+
+I love building things, solving problems, experimenting with AI, training models, and understanding how systems work under the hood.<br><br>
+
+🧠 **What I Do:** Full-Stack Development | Data Science | AI/ML | LLMs | Speech & TTS | Automation | Logic Building<br><br>
+
+**My Perspective:** I study life, build with code, and experiment with intelligence.<br><br>
+
+Always learning. Always building. Always experimenting.<br><br>
+
+**CODELIX** — *Where Biology Meets Technology.* 🧬💻🤖
+
 
 
 
